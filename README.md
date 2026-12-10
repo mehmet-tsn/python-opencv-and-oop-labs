@@ -6,8 +6,8 @@ A modular computer vision and Object-Oriented Programming (OOP) repository built
 
 ## Development Status
 
-* **Project Stage:** **Active Development (Work in Progress).**
-* **Current & Upcoming Modules:** Core underwater contrast normalization, histogram equalization, and HSV contour detection scripts are implemented. Ongoing work includes integrating **morphological noise filtering, multi-object contour counting, corner/feature detection (Shi-Tomasi), and modular OOP vision pipelines**.
+* **Project Stage:** **Work in Progress (Ongoing Study & Development).**
+* **Scope Note:** This repository is an active study and experimentation workspace rather than a finalized software package. Existing scripts cover foundational image processing implementations, and the repository is updated incrementally as ongoing computer vision research and practice continue.
 
 ---
 
